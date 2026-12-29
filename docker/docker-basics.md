@@ -25,3 +25,4 @@ The container ran in foreground mode and was stopped using Ctrl+C.
 - Docker Hub: Registry for Docker images.
 - -d: Runs a container in detached mode.
 - -p: Maps host port to container port.
+
